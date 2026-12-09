@@ -9,7 +9,7 @@
   "private": true,
   "dependencies": {
     "@elevenlabs/elevenlabs-js": "^2.77.0",
-    "@remotion/cli": "4.0.542",
+    "@remotion/cli": "4.0.549",
     "@remotion/google-fonts": "^4.0.542",
     "@remotion/media": "^4.0.542",
     "react": "19.3.1",
